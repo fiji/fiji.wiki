@@ -1,0 +1,1 @@
+1. Clone [fiji/fiji](https://github.com/fiji/fiji), [scijava/scijava-scripts](https://github.com/scijava-scripts) and [scijava/pom-scijava](https://github.com/scijava/pom-scijava) repositories
